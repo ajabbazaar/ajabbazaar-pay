@@ -88,6 +88,7 @@
 (function(){
   const UPI_ID = "Q715591950@ybl";
   const MOBILE = "7601952219";
+  const UPIMOBILE = "7601952219";
   const MERCHANT_NAME = "AJAB BAZAAR";
 
   function getQueryParam(name){
@@ -183,7 +184,7 @@
       ta.remove();
     }
   }
-  document.getElementById('copyMobile').addEventListener('click', ()=> copyText(MOBILE, 'Mobile'));
+  document.getElementById('copyMobile').addEventListener('click', ()=> copyText(UPIMOBILE, 'Mobile'));
   document.getElementById('copyUPI').addEventListener('click', ()=> copyText(UPI_ID, 'UPI ID'));
 
   let toastTimer=null;
